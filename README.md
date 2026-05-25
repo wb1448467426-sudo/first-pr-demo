@@ -1,6 +1,6 @@
 # first-pr-demo
 
-A small pratice repo for learning the GitHub pull request workflow.
+A small practice repo for learning the GitHub pull request workflow.
 
 ## What this is
 
